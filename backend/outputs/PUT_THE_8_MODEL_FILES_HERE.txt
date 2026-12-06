@@ -1,0 +1,6 @@
+Copy these 8 files here (they are inside outputs/ of deploy_pkg.zip, downloaded from Kaggle):
+  ppo_seg.zip
+  ann_rl_both.joblib
+  deploy_cfg.json
+  cnn_rl_fold0.pt  cnn_rl_fold1.pt  cnn_rl_fold2.pt  cnn_rl_fold3.pt  cnn_rl_fold4.pt
+(Image-only model: rl + both, without --meta.)
